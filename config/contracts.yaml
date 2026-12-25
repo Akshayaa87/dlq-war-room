@@ -1,0 +1,17 @@
+dataset: orders
+primary_key: order_id
+currency_unit: cents
+max_null_rate: 0.05
+amount_bounds_cents:
+  min: 100
+  max: 5000000
+allowed_statuses:
+  - PAID
+  - PENDING
+  - REFUNDED
+required_fields:
+  - order_id
+  - event_ts
+  - amount_cents
+  - currency
+  - status
